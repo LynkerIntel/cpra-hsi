@@ -302,47 +302,47 @@ run_one() {
 
 
 # ------ G417 -----------------------------------------------------------
-run_one "G417 WY06 SLR000" \
-  --data-dir '/Volumes/dmr-disk/cpra/G417' \
-  --dem-path /Users/dillonragar/data/cpra/60m_dem_1280_3200_padded.tif \
-  --domain-path /Users/dillonragar/data/cpra/D3D_model_domain.tif \
-  --group G417 --wy 06 --slr 000 \
-  --input-version V2 --output-version V4
+# run_one "G417 WY06 SLR000" \
+#   --data-dir '/Volumes/dmr-disk/cpra/G417' \
+#   --dem-path /Users/dillonragar/data/cpra/60m_dem_1280_3200_padded.tif \
+#   --domain-path /Users/dillonragar/data/cpra/D3D_model_domain.tif \
+#   --group G417 --wy 06 --slr 000 \
+#   --input-version V2 --output-version V4
 
-run_one "G417 WY06 SLR328" \
-  --data-dir '/Volumes/dmr-disk/cpra/G417' \
-  --dem-path /Users/dillonragar/data/cpra/60m_dem_1280_3200_padded.tif \
-  --domain-path /Users/dillonragar/data/cpra/D3D_model_domain.tif \
-  --group G417 --wy 06 --slr 328 \
-  --input-version V2 --output-version V4
+# run_one "G417 WY06 SLR328" \
+#   --data-dir '/Volumes/dmr-disk/cpra/G417' \
+#   --dem-path /Users/dillonragar/data/cpra/60m_dem_1280_3200_padded.tif \
+#   --domain-path /Users/dillonragar/data/cpra/D3D_model_domain.tif \
+#   --group G417 --wy 06 --slr 328 \
+#   --input-version V2 --output-version V4
 
-run_one "G417 WY20 SLR000" \
-  --data-dir '/Volumes/dmr-disk/cpra/G417' \
-  --dem-path /Users/dillonragar/data/cpra/60m_dem_1280_3200_padded.tif \
-  --domain-path /Users/dillonragar/data/cpra/D3D_model_domain.tif \
-  --group G417 --wy 20 --slr 000 \
-  --input-version V2 --output-version V4
+# run_one "G417 WY20 SLR000" \
+#   --data-dir '/Volumes/dmr-disk/cpra/G417' \
+#   --dem-path /Users/dillonragar/data/cpra/60m_dem_1280_3200_padded.tif \
+#   --domain-path /Users/dillonragar/data/cpra/D3D_model_domain.tif \
+#   --group G417 --wy 20 --slr 000 \
+#   --input-version V2 --output-version V4
 
-run_one "G417 WY20 SLR328" \
-  --data-dir '/Volumes/dmr-disk/cpra/G417' \
-  --dem-path /Users/dillonragar/data/cpra/60m_dem_1280_3200_padded.tif \
-  --domain-path /Users/dillonragar/data/cpra/D3D_model_domain.tif \
-  --group G417 --wy 20 --slr 328 \
-  --input-version V2 --output-version V4
+# run_one "G417 WY20 SLR328" \
+#   --data-dir '/Volumes/dmr-disk/cpra/G417' \
+#   --dem-path /Users/dillonragar/data/cpra/60m_dem_1280_3200_padded.tif \
+#   --domain-path /Users/dillonragar/data/cpra/D3D_model_domain.tif \
+#   --group G417 --wy 20 --slr 328 \
+#   --input-version V2 --output-version V4
 
-run_one "G417 WY22 SLR000" \
-  --data-dir '/Volumes/dmr-disk/cpra/G417' \
-  --dem-path /Users/dillonragar/data/cpra/60m_dem_1280_3200_padded.tif \
-  --domain-path /Users/dillonragar/data/cpra/D3D_model_domain.tif \
-  --group G417 --wy 22 --slr 000 \
-  --input-version V2 --output-version V4
+# run_one "G417 WY22 SLR000" \
+#   --data-dir '/Volumes/dmr-disk/cpra/G417' \
+#   --dem-path /Users/dillonragar/data/cpra/60m_dem_1280_3200_padded.tif \
+#   --domain-path /Users/dillonragar/data/cpra/D3D_model_domain.tif \
+#   --group G417 --wy 22 --slr 000 \
+#   --input-version V2 --output-version V4
 
-run_one "G417 WY22 SLR328" \
-  --data-dir '/Volumes/dmr-disk/cpra/G417' \
-  --dem-path /Users/dillonragar/data/cpra/60m_dem_1280_3200_padded.tif \
-  --domain-path /Users/dillonragar/data/cpra/D3D_model_domain.tif \
-  --group G417 --wy 22 --slr 328 \
-  --input-version V2 --output-version V4
+# run_one "G417 WY22 SLR328" \
+#   --data-dir '/Volumes/dmr-disk/cpra/G417' \
+#   --dem-path /Users/dillonragar/data/cpra/60m_dem_1280_3200_padded.tif \
+#   --domain-path /Users/dillonragar/data/cpra/D3D_model_domain.tif \
+#   --group G417 --wy 22 --slr 328 \
+#   --input-version V2 --output-version V4
 
 # # --- G400 ---------------------------------------------------------------
 # run_one "G400 WY06 SLR000" \
@@ -405,6 +405,156 @@ run_one "G417 WY22 SLR328" \
 #   --data-dir /Users/dillonragar/data/cpra \
 #   --group G900 --wy 22 --slr 328 \
 #   --input-version V2 --output-version V4
+
+# ------ G079 (staging_zarr) ----------------------------------------------
+run_one "G079 WY06 SLR000" \
+  --data-dir '/Volumes/dmr-disk/cpra/staging_zarr/G079' \
+  --dem-path /Users/dillonragar/data/cpra/60m_dem_1280_3200_padded.tif \
+  --domain-path /Users/dillonragar/data/cpra/D3D_model_domain.tif \
+  --group G079 --wy 06 --slr 000 \
+  --input-version V2 --output-version V4
+
+run_one "G079 WY06 SLR328" \
+  --data-dir '/Volumes/dmr-disk/cpra/staging_zarr/G079' \
+  --dem-path /Users/dillonragar/data/cpra/60m_dem_1280_3200_padded.tif \
+  --domain-path /Users/dillonragar/data/cpra/D3D_model_domain.tif \
+  --group G079 --wy 06 --slr 328 \
+  --input-version V2 --output-version V4
+
+run_one "G079 WY20 SLR000" \
+  --data-dir '/Volumes/dmr-disk/cpra/staging_zarr/G079' \
+  --dem-path /Users/dillonragar/data/cpra/60m_dem_1280_3200_padded.tif \
+  --domain-path /Users/dillonragar/data/cpra/D3D_model_domain.tif \
+  --group G079 --wy 20 --slr 000 \
+  --input-version V2 --output-version V4
+
+run_one "G079 WY20 SLR328" \
+  --data-dir '/Volumes/dmr-disk/cpra/staging_zarr/G079' \
+  --dem-path /Users/dillonragar/data/cpra/60m_dem_1280_3200_padded.tif \
+  --domain-path /Users/dillonragar/data/cpra/D3D_model_domain.tif \
+  --group G079 --wy 20 --slr 328 \
+  --input-version V2 --output-version V4
+
+run_one "G079 WY22 SLR000" \
+  --data-dir '/Volumes/dmr-disk/cpra/staging_zarr/G079' \
+  --dem-path /Users/dillonragar/data/cpra/60m_dem_1280_3200_padded.tif \
+  --domain-path /Users/dillonragar/data/cpra/D3D_model_domain.tif \
+  --group G079 --wy 22 --slr 000 \
+  --input-version V2 --output-version V4
+
+run_one "G079 WY22 SLR328" \
+  --data-dir '/Volumes/dmr-disk/cpra/staging_zarr/G079' \
+  --dem-path /Users/dillonragar/data/cpra/60m_dem_1280_3200_padded.tif \
+  --domain-path /Users/dillonragar/data/cpra/D3D_model_domain.tif \
+  --group G079 --wy 22 --slr 328 \
+  --input-version V2 --output-version V4
+
+
+# G114 has no WY06 inputs in staging_zarr.
+# ------ G114 (staging_zarr) ----------------------------------------------
+# run_one "G114 WY20 SLR000" \
+#   --data-dir '/Volumes/dmr-disk/cpra/staging_zarr/G114' \
+#   --dem-path /Users/dillonragar/data/cpra/60m_dem_1280_3200_padded.tif \
+#   --domain-path /Users/dillonragar/data/cpra/D3D_model_domain.tif \
+#   --group G114 --wy 20 --slr 000 \
+#   --input-version V2 --output-version V4
+
+# run_one "G114 WY20 SLR328" \
+#   --data-dir '/Volumes/dmr-disk/cpra/staging_zarr/G114' \
+#   --dem-path /Users/dillonragar/data/cpra/60m_dem_1280_3200_padded.tif \
+#   --domain-path /Users/dillonragar/data/cpra/D3D_model_domain.tif \
+#   --group G114 --wy 20 --slr 328 \
+#   --input-version V2 --output-version V4
+
+# run_one "G114 WY22 SLR000" \
+#   --data-dir '/Volumes/dmr-disk/cpra/staging_zarr/G114' \
+#   --dem-path /Users/dillonragar/data/cpra/60m_dem_1280_3200_padded.tif \
+#   --domain-path /Users/dillonragar/data/cpra/D3D_model_domain.tif \
+#   --group G114 --wy 22 --slr 000 \
+#   --input-version V2 --output-version V4
+
+# run_one "G114 WY22 SLR328" \
+#   --data-dir '/Volumes/dmr-disk/cpra/staging_zarr/G114' \
+#   --dem-path /Users/dillonragar/data/cpra/60m_dem_1280_3200_padded.tif \
+#   --domain-path /Users/dillonragar/data/cpra/D3D_model_domain.tif \
+#   --group G114 --wy 22 --slr 328 \
+#   --input-version V2 --output-version V4
+
+
+# G133 has no WY06 inputs in staging_zarr.
+# ------ G133 (staging_zarr) ----------------------------------------------
+# run_one "G133 WY20 SLR000" \
+#   --data-dir '/Volumes/dmr-disk/cpra/staging_zarr/G133' \
+#   --dem-path /Users/dillonragar/data/cpra/60m_dem_1280_3200_padded.tif \
+#   --domain-path /Users/dillonragar/data/cpra/D3D_model_domain.tif \
+#   --group G133 --wy 20 --slr 000 \
+#   --input-version V2 --output-version V4
+
+# run_one "G133 WY20 SLR328" \
+#   --data-dir '/Volumes/dmr-disk/cpra/staging_zarr/G133' \
+#   --dem-path /Users/dillonragar/data/cpra/60m_dem_1280_3200_padded.tif \
+#   --domain-path /Users/dillonragar/data/cpra/D3D_model_domain.tif \
+#   --group G133 --wy 20 --slr 328 \
+#   --input-version V2 --output-version V4
+
+# run_one "G133 WY22 SLR000" \
+#   --data-dir '/Volumes/dmr-disk/cpra/staging_zarr/G133' \
+#   --dem-path /Users/dillonragar/data/cpra/60m_dem_1280_3200_padded.tif \
+#   --domain-path /Users/dillonragar/data/cpra/D3D_model_domain.tif \
+#   --group G133 --wy 22 --slr 000 \
+#   --input-version V2 --output-version V4
+
+# run_one "G133 WY22 SLR328" \
+#   --data-dir '/Volumes/dmr-disk/cpra/staging_zarr/G133' \
+#   --dem-path /Users/dillonragar/data/cpra/60m_dem_1280_3200_padded.tif \
+#   --domain-path /Users/dillonragar/data/cpra/D3D_model_domain.tif \
+#   --group G133 --wy 22 --slr 328 \
+#   --input-version V2 --output-version V4
+
+
+# ------ G405 (staging_zarr) ----------------------------------------------
+run_one "G405 WY06 SLR000" \
+  --data-dir '/Volumes/dmr-disk/cpra/staging_zarr/G405' \
+  --dem-path /Users/dillonragar/data/cpra/60m_dem_1280_3200_padded.tif \
+  --domain-path /Users/dillonragar/data/cpra/D3D_model_domain.tif \
+  --group G405 --wy 06 --slr 000 \
+  --input-version V2 --output-version V4
+
+run_one "G405 WY06 SLR328" \
+  --data-dir '/Volumes/dmr-disk/cpra/staging_zarr/G405' \
+  --dem-path /Users/dillonragar/data/cpra/60m_dem_1280_3200_padded.tif \
+  --domain-path /Users/dillonragar/data/cpra/D3D_model_domain.tif \
+  --group G405 --wy 06 --slr 328 \
+  --input-version V2 --output-version V4
+
+run_one "G405 WY20 SLR000" \
+  --data-dir '/Volumes/dmr-disk/cpra/staging_zarr/G405' \
+  --dem-path /Users/dillonragar/data/cpra/60m_dem_1280_3200_padded.tif \
+  --domain-path /Users/dillonragar/data/cpra/D3D_model_domain.tif \
+  --group G405 --wy 20 --slr 000 \
+  --input-version V2 --output-version V4
+
+run_one "G405 WY20 SLR328" \
+  --data-dir '/Volumes/dmr-disk/cpra/staging_zarr/G405' \
+  --dem-path /Users/dillonragar/data/cpra/60m_dem_1280_3200_padded.tif \
+  --domain-path /Users/dillonragar/data/cpra/D3D_model_domain.tif \
+  --group G405 --wy 20 --slr 328 \
+  --input-version V2 --output-version V4
+
+run_one "G405 WY22 SLR000" \
+  --data-dir '/Volumes/dmr-disk/cpra/staging_zarr/G405' \
+  --dem-path /Users/dillonragar/data/cpra/60m_dem_1280_3200_padded.tif \
+  --domain-path /Users/dillonragar/data/cpra/D3D_model_domain.tif \
+  --group G405 --wy 22 --slr 000 \
+  --input-version V2 --output-version V4
+
+run_one "G405 WY22 SLR328" \
+  --data-dir '/Volumes/dmr-disk/cpra/staging_zarr/G405' \
+  --dem-path /Users/dillonragar/data/cpra/60m_dem_1280_3200_padded.tif \
+  --domain-path /Users/dillonragar/data/cpra/D3D_model_domain.tif \
+  --group G405 --wy 22 --slr 328 \
+  --input-version V2 --output-version V4
+
 
 # --- Summary ------------------------------------------------------------
 echo

@@ -1469,7 +1469,7 @@ class VegTransition:
                         "coordinates": "spatial_ref",
                         "units": "percent",
                         "long_name": (
-                            "Year 0 Percentage Cover of Bottomland Hardwood Zone II"
+                            "Year 0 Percentage Cover of Swamp (Zone II)"
                         ),
                     },
                 ),
@@ -1481,7 +1481,7 @@ class VegTransition:
                         "coordinates": "spatial_ref",
                         "units": "percent",
                         "long_name": (
-                            "Year 0 Percentage Cover of Bottomland Hardwood Zone III"
+                            "Year 0 Percentage Cover of Lower Bottomland Hardwood (Zone III)"
                         ),
                     },
                 ),
@@ -1493,7 +1493,7 @@ class VegTransition:
                         "coordinates": "spatial_ref",
                         "units": "percent",
                         "long_name": (
-                            "Year 0 Percentage Cover of Bottomland Hardwood Zone IV"
+                            "Year 0 Percentage Cover of Middle Bottomland Hardwood (Zone IV)"
                         ),
                     },
                 ),
@@ -1505,7 +1505,7 @@ class VegTransition:
                         "coordinates": "spatial_ref",
                         "units": "percent",
                         "long_name": (
-                            "Year 0 Percentage Cover of Swamp Zone V"
+                            "Year 0 Percentage Cover of Upper Bottomland Hardwood (Zone V)"
                         ),
                     },
                 ),
@@ -1533,7 +1533,7 @@ class VegTransition:
             attrs={
                 "title": "WVA Extent Metrics Year 0 (480m)",
                 "description": (
-                    "Initial condition extent percentages for BLH (Zones II-IV) and Swamp (Zone V)"
+                    "Initial condition extent percentages for BLH (Zones III-V) and Swamp (Zone II)"
                 ),
             },
         )
